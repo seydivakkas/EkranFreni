@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield silhouette -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M54,22L78,31V53C78,68.5 67.8,81.8 54,86C40.2,81.8 30,68.5 30,53V31L54,22Z" />
+    <!-- Inner dark screen card -->
+    <path
+        android:fillColor="#14171A"
+        android:pathData="M54,28L72,34.8V52.5C72,64.8 64.2,75.4 54,79.2C43.8,75.4 36,64.8 36,52.5V34.8L54,28Z" />
+    <!-- Top sensitive line (normal subtle) -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M42,41h24v3.5h-24z" />
+    <!-- Middle redacted blackout bar with white brake frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,49h30v9h-30z" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M41.5,51.5h25v4h-25z" />
+    <!-- Bottom short sensitive line -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M42,62.5h16v3.5h-16z" />
+</vector>
