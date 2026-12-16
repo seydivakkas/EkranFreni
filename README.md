@@ -11,6 +11,26 @@ EkranFreni, ekran görüntülerini WhatsApp, sosyal medya veya e-posta üzerinde
 
 ---
 
+## Uygulama Demosu
+
+<p align="center">
+  <img src="docs/demo.gif" alt="EkranFreni Sayfa Sayfa Kullanım Demosu" width="320" />
+</p>
+
+## Ekran Görüntüleri (Sayfa Sayfa)
+
+| 1. Karşılama Ekranı | 2. Otomatik OCR Sansürleme | 3. Orijinal / Sansürlü Görünüm |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-ana-ekran.png" alt="Karşılama Ekranı" width="230" /> | <img src="docs/screenshots/02-otomatik-sansur.png" alt="Otomatik OCR Sansürleme" width="230" /> | <img src="docs/screenshots/03-orijinal-karsilastirma.png" alt="Orijinal ve Sansürlü Karşılaştırma" width="230" /> |
+| Galeri izni istemeden Photo Picker veya Paylaş menüsünden görsel seçimi. | TCKN, IBAN, telefon, e-posta, kart no, IP ve ad soyad alanları cihaz içinde anında gizlenir. | Tespit edilen riskli bölgeler **Orijinal** görünümde kırmızı çerçeveyle incelenebilir. |
+
+| 4. Elle Sansür & Düzenleme | 5. Gizlilik Kontrolü Uyarısı | 6. Güvenli Paylaşım |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/04-manuel-duzenleme.png" alt="Elle Sansür ve Geri Al" width="230" /> | <img src="docs/screenshots/05-gizlilik-uyarisi.png" alt="Gizlilik Kontrolü Uyarısı" width="230" /> | <img src="docs/screenshots/06-paylasim-menusu.png" alt="Güvenli Paylaşım Menüsü" width="230" /> |
+| Sürükleyerek ek kutu çizme, alt çiplerle alan aç/kapat ve **Geri Al / İleri Al** geçmişi. | Paylaşmadan önce 2. OCR taraması açık kalan hassas veriyi yakalayıp tek dokunuşla kapatır. | Kalan alanlar otomatik kapatılır ve EXIF'siz temiz PNG olarak paylaşılır. |
+
+---
+
 ## Özellikler
 
 - **Tamamen Çevrimdışı Cihaz İçi OCR:** Google ML Kit Text Recognition (Latin) modeli APK içine gömülüdür; internet izni veya harici sunucu kullanmaz.
